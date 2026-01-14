@@ -1,5 +1,7 @@
 from .api import get_messages
 
+import utils.transport
+import utils.session
 # Make unittest ignore frames in this module when reporting failures.
 __unittest = True
 
